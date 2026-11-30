@@ -1,0 +1,143 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+}
+header{
+    background-image: url(https://bootstrapmade.com/content/demo/Tour/assets/img/travel/showcase-8.webp);
+    background-size: cover;
+    padding: 20px;
+}
+.menu{
+    display: flex;
+    height: 60px;
+    max-width: 100%;
+    border-radius: 20px;
+    justify-content: space-around;
+    align-items: center;
+    margin-left: 100px;
+    margin-right: 100px;
+    ul{
+        display: flex;
+        align-items: center;
+        li{
+            list-style: none;
+            padding: 10px;
+            a{
+                color:#CBCBCB;
+                text-decoration: none;
+            }
+        }
+    }
+    background-color: #565251;
+    button{
+        background-color: #008CAD;
+        border: 2px solid #008CAD;
+        border-radius: 20px;
+        height: 30px;
+        color: #FFFFFF;
+        width: 100px;
+        
+    }
+    h1{
+        color: #FFFFFF;
+    }
+}
+.tittle{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    color: white;
+    margin: 50px;
+}
+.dd{
+    font-size: 50px;
+}
+.content{
+    padding: 10px;
+}
+.home{
+    display: flex;
+    width: 200px;
+    justify-content: space-around;
+    color: white;
+    a{
+        text-decoration: none;
+    }
+}
+main{
+    padding: 50px 90px 50px 90px;
+    height: 1500px;
+}
+.sg{
+    height: 500px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-image: url(https://bootstrapmade.com/content/demo/Tour/assets/img/travel/destination-3.webp);
+    color: white;
+    background-size: cover;
+}
+.big{
+    font-size: 50px;
+    padding: 30px;
+}
+.sm{
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+}
+.mv{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 50px;
+    color: #1C4B56;
+}
+.card{
+    border: 2px solid black;
+    border-radius: 20px;
+     width: 300px;
+    img{
+        width: 300px;
+        border-top-left-radius: 20px;
+        border-top-right-radius: 20px;
+    }
+    .cont{
+        h1{
+            font-size: 20px;
+            padding: 0px 0px 10px 0px;
+        }
+        margin: 20px;
+    }
+}
+.mva{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 30px;
+    margin: 0px 170px 0 170px;
+}
+.at{
+    background-color: #007691;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    color: white;
+    margin: 40px;
+    p{
+        margin: 25px;
+    }
+    height: 200px;
+    margin: 50px;
+}
+.btnl{
+    height: 50px;
+    width: 200px;
+    background-color: white;
+}

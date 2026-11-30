@@ -1,0 +1,70 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+header{
+    background-color: #FFFF00;
+    height: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.name{
+    background-color: #1ABC9C;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 250px;
+}
+.menu{
+    background-color:#333333 ;
+    display: flex;
+    justify-content: flex-start;
+    height: 50px;
+}
+.btn{
+    background-color: #333333;
+    color: white;
+    border: 1px solid #333333;
+    width: 50px;
+}
+.btn:hover{
+    background-color: white;
+}
+main{
+    display: grid;
+    grid-template-columns: 1fr 3fr;
+    height: 800px;
+}
+.info{
+    background-color: #F1F1F1;
+    height: 800px;
+    padding: 1.5rem;
+}
+.content{
+    padding: 1.5rem;
+}
+footer{
+    background-color: #DDDDDD;
+    color:black;
+    height: 150px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.img{
+    background-color: #999999;
+    margin-bottom: 1.25rem
+}
+.info h1, .info h2, .content h1 {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+strong {
+    display: block; /* Chuyển sang block để nhận margin */
+    margin-bottom: 1rem;
+}
